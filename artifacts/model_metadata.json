@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "source_url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+  "source_file": "processed.cleveland.data",
+  "file_sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+  "target_mapping": {
+    "0": 0,
+    "1_to_4": 1,
+    "description": "original target > 0 maps to 1; otherwise 0"
+  },
+  "seed": 42,
+  "rf_params": {
+    "n_estimators": 300,
+    "min_samples_leaf": 2,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "threshold": 0.5,
+  "class_counts": {
+    "full_dataset": {
+      "negative": 164,
+      "positive": 139
+    },
+    "training_split": {
+      "negative": 131,
+      "positive": 111
+    },
+    "test_split": {
+      "negative": 33,
+      "positive": 28
+    }
+  },
+  "feature_stats": {
+    "age": {
+      "min": 29.0,
+      "max": 77.0,
+      "median": 56.0,
+      "mode": 57.0
+    },
+    "trestbps": {
+      "min": 94.0,
+      "max": 200.0,
+      "median": 130.0,
+      "mode": 120.0
+    },
+    "chol": {
+      "min": 126.0,
+      "max": 564.0,
+      "median": 244.5,
+      "mode": 204.0
+    },
+    "thalach": {
+      "min": 71.0,
+      "max": 202.0,
+      "median": 153.5,
+      "mode": 162.0
+    },
+    "oldpeak": {
+      "min": 0.0,
+      "max": 6.2,
+      "median": 0.8,
+      "mode": 0.0
+    },
+    "sex": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "mode": 1.0
+    },
+    "fbs": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mode": 0.0
+    },
+    "exang": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mode": 0.0
+    },
+    "ca": {
+      "min": 0.0,
+      "max": 3.0,
+      "median": 0.0,
+      "mode": 0.0
+    },
+    "cp": {
+      "min": 1.0,
+      "max": 4.0,
+      "median": 3.0,
+      "mode": 4.0
+    },
+    "restecg": {
+      "min": 0.0,
+      "max": 2.0,
+      "median": 0.0,
+      "mode": 0.0
+    },
+    "slope": {
+      "min": 1.0,
+      "max": 3.0,
+      "median": 2.0,
+      "mode": 1.0
+    },
+    "thal": {
+      "min": 3.0,
+      "max": 7.0,
+      "median": 3.0,
+      "mode": 3.0
+    }
+  },
+  "trained_at": "2026-12-19T06:24:58.538269+00:00",
+  "versions": {
+    "python": "3.11.9",
+    "sklearn": "1.9.1",
+    "shap": "0.51.0",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6"
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true
+  },
+  "cv": {
+    "folds": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "primary_metric": "roc_auc"
+  }
+}
